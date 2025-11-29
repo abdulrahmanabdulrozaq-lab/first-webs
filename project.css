@@ -1,0 +1,68 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: url(./assets/images/background-desktop.png);
+}
+.logo-full{
+    display: block;
+    margin: 0 auto;
+}
+.top-image{
+    display: flex;
+    margin-left: 62%;
+    position: absolute;
+    width: 400px;
+}
+.first-p{
+    color: white;
+    text-align: center;
+    font-size: 50px;
+}
+.span{
+    color: hsl(7, 88%, 67%);
+}
+.second-p{
+    text-align: center;
+    font-size: larger;
+    color: hsl(252, 6%, 83%);
+}
+.span2{
+    color: hsl(7, 88%, 67%);
+}
+.container{
+    margin: 0 auto;
+}
+.ticket{
+    position: absolute;
+    left: 25%;
+}
+.pattern{
+    margin-left: 300px;
+}
+.first{
+    margin-top: 30px;
+}
+.first>h3{
+    color: hsl(245, 15%, 58%);
+    margin-left: 50px;
+    margin-top: -5px;
+}
+.avatar{
+    border-radius: 20px;
+    width: 100px;
+    height: 100px;
+    margin-top: 90px;
+}
+.second{
+    display: flex;
+    flex-direction: row;
+}
+.child{
+    margin-top: 85px;
+    color: white;
+    margin-left: 20px;
+}
+.bottom{
+    width: 400px;
+}
